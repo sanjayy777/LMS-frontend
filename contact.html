@@ -1,34 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Contact</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the LearnHub team.">
+  <title>Contact — LearnHub LMS</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page="contact">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Learn<span>Hub</span></a>
+      <div class="nav-links">
+        <a href="index.html" data-page="home">Home</a>
+        <a href="courses.html" data-page="courses">Courses</a>
+        <a href="my-learning.html" data-page="my-learning">My Learning<span id="nav-enrolled-count"></span></a>
+        <a href="contact.html" data-page="contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-<nav>
-  <h2>LMS</h2>
-  <div>
-    <a href="index.html">Home</a>
-    <a href="courses.html">Courses</a>
-    <a href="contact.html">Contact</a>
-  </div>
-</nav>
+  <main class="container">
+    <h1 class="page-title">Contact Us</h1>
+    <p class="page-subtitle">Questions about a course? Send us a message.</p>
 
-<h2 class="title">Contact Us</h2>
+    <form id="contactForm" class="form" novalidate>
+      <div>
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="e.g. Sanjay" autocomplete="name">
+      </div>
+      <div>
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+      </div>
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
+      </div>
+      <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </main>
 
-<form id="contactForm" class="form">
-  <input type="text" id="name" placeholder="Name">
-  <input type="email" id="email" placeholder="Email">
-  <textarea id="message" placeholder="Message"></textarea>
-  <button type="submit">Submit</button>
-  <p id="error"></p>
-</form>
+  <footer class="site-footer">
+    <p><a href="index.html">Home</a> | <a href="courses.html">Courses</a> |
+       <a href="my-learning.html">My Learning</a> | <a href="contact.html">Contact</a></p>
+    <p>LearnHub LMS — built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
 
-<footer>
-  <p>Home | Courses | Contact</p>
-</footer>
-
-<script src="script.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

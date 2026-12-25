@@ -1,47 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Courses</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the LearnHub course catalogue — search and filter courses by category and level.">
+  <title>Courses — LearnHub LMS</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page="courses">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Learn<span>Hub</span></a>
+      <div class="nav-links">
+        <a href="index.html" data-page="home">Home</a>
+        <a href="courses.html" data-page="courses">Courses</a>
+        <a href="my-learning.html" data-page="my-learning">My Learning<span id="nav-enrolled-count"></span></a>
+        <a href="contact.html" data-page="contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-<nav>
-  <h2>LMS</h2>
-  <div>
-    <a href="index.html">Home</a>
-    <a href="courses.html">Courses</a>
-    <a href="contact.html">Contact</a>
-  </div>
-</nav>
+  <main class="container">
+    <h1 class="page-title">Our Courses</h1>
+    <p class="page-subtitle">Search by keyword, or filter by category and level. Click Details to see the full curriculum.</p>
 
-<h2 class="title">Our Courses</h2>
+    <section class="controls" aria-label="Search and filter courses">
+      <div>
+        <label for="search">Search courses</label>
+        <input type="search" id="search" placeholder="e.g. React, SQL, testing…" autocomplete="off">
+      </div>
+      <div>
+        <label for="filter-category">Category</label>
+        <select id="filter-category"><!-- Options built by app.js from data.js --></select>
+      </div>
+      <div>
+        <label for="filter-level">Level</label>
+        <select id="filter-level">
+          <option>All</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+      </div>
+    </section>
 
-<div class="courses-page">
+    <p id="result-count" role="status" aria-live="polite"></p>
+    <div class="grid" id="course-grid"><!-- Rendered by app.js from data.js --></div>
+  </main>
 
-  <div class="card">
-    <img src="https://via.placeholder.com/200" alt="">
-    <h3>React Basics</h3>
-    <p>Learn fundamentals of React</p>
-    <p><b>Instructor:</b> John Doe</p>
-    <p><b>Duration:</b> 4 Weeks</p>
-    <button>Enroll</button>
-  </div>
+  <footer class="site-footer">
+    <p><a href="index.html">Home</a> | <a href="courses.html">Courses</a> |
+       <a href="my-learning.html">My Learning</a> | <a href="contact.html">Contact</a></p>
+    <p>LearnHub LMS — built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
 
-  <div class="card">
-    <img src="https://via.placeholder.com/200" alt="">
-    <h3>UI/UX Design</h3>
-    <p>Design beautiful interfaces</p>
-    <p><b>Instructor:</b> Jane Smith</p>
-    <p><b>Duration:</b> 3 Weeks</p>
-    <button>Enroll</button>
-  </div>
-
-</div>
-
-<footer>
-  <p>Home | Courses | Contact</p>
-</footer>
-
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

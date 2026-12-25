@@ -1,58 +1,74 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>LMS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LearnHub — a learning management system frontend. Browse courses, enrol, and track your progress.">
+  <title>LearnHub LMS — Learn Anytime, Anywhere</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page="home">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Learn<span>Hub</span></a>
+      <div class="nav-links">
+        <a href="index.html" data-page="home">Home</a>
+        <a href="courses.html" data-page="courses">Courses</a>
+        <a href="my-learning.html" data-page="my-learning">My Learning<span id="nav-enrolled-count"></span></a>
+        <a href="contact.html" data-page="contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-<!-- Navbar -->
-<nav>
-  <h2>LMS</h2>
-  <div>
-    <a href="index.html">Home</a>
-    <a href="courses.html">Courses</a>
-    <a href="contact.html">Contact</a>
-  </div>
-</nav>
+  <main>
+    <section class="hero">
+      <h1>Learn Anytime, Anywhere</h1>
+      <p>Upgrade your skills with practical, project-based courses in frontend, Java, data, design, and testing — and track your progress lesson by lesson.</p>
+      <a class="btn btn-light" href="courses.html">Explore Courses</a>
+    </section>
 
-<!-- Hero Section -->
-<section class="hero">
-  <h1>Learn Anytime, Anywhere</h1>
-  <p>Upgrade your skills with top courses</p>
-  <button>Explore Courses</button>
-</section>
+    <section class="section container" aria-labelledby="features-heading">
+      <h2 id="features-heading">Why LearnHub?</h2>
+      <p class="subtitle">Everything you need to start learning today.</p>
+      <div class="features">
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🎓</div>
+          <h3>Expert Trainers</h3>
+          <p>Learn from experienced instructors with structured, beginner-friendly curricula.</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🕒</div>
+          <h3>Flexible Learning</h3>
+          <p>Self-paced lessons that fit around college, work, and job preparation.</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">📈</div>
+          <h3>Track Your Progress</h3>
+          <p>Enrol in courses, tick off lessons, and watch your completion percentage grow.</p>
+        </article>
+      </div>
+    </section>
 
+    <section class="section container" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Courses</h2>
+      <p class="subtitle">Our highest-rated courses, loved by learners.</p>
+      <div class="grid" id="featured-courses"><!-- Rendered by app.js from data.js --></div>
+    </section>
+
+    <section class="cta">
+      <h2>Start Learning Today</h2>
+      <p>Pick a course, enrol in one click, and begin your first lesson.</p>
+      <a class="btn btn-light" href="courses.html">Get Started</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">Home</a> | <a href="courses.html">Courses</a> |
+       <a href="my-learning.html">My Learning</a> | <a href="contact.html">Contact</a></p>
+    <p>LearnHub LMS — built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
-
-<!-- Features Section -->
-<section class="features">
-  <div class="card">Expert Trainers</div>
-  <div class="card">Flexible Learning</div>
-  <div class="card">Certification</div>
-</section>
-
-<!-- Courses Section -->
-<section class="courses">
-  <div class="card">
-    <h3>React Basics</h3>
-    <p>Learn fundamentals of React</p>
-  </div>
-
-  <div class="card">
-    <h3>UI/UX Design</h3>
-    <p>Design beautiful interfaces</p>
-  </div>
-</section>
-
-<!-- CTA Section -->
-<section class="cta">
-  <h2>Start Learning Today</h2>
-  <button>Get Started</button>
-</section>
-
-<!-- Footer -->
-<footer>
-  <p>Home | Courses | Contact</p>
-</footer>
